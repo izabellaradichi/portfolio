@@ -55,8 +55,13 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
 figure figcaption{font-size:13px !important;color:#5c5f66 !important;line-height:1.5 !important;}
 .box30 div div{font-size:15px !important;line-height:1.6 !important;color:#3b3e44 !important;}
 footer[id="contato"]{border-top:1px solid rgba(34,36,40,0.12) !important;}
-@media (max-width:640px){.outros-grid{grid-template-columns:1fr !important;}}
-h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !important;font-weight:600 !important;line-height:1.4 !important;}
+html{scroll-behavior:auto !important;}
+*{transition:none !important;animation:none !important;}
+[aria-label="Iza está digitando"] *{animation-name:chat-dot !important;animation-duration:0.9s !important;animation-iteration-count:infinite !important;animation-timing-function:ease-in-out !important;}
+*:hover{transform:none !important;}
+[data-marquee-wrap]{overflow-x:auto !important;}
+[data-marquee-dup]{display:none !important;}
+footer[id="contato"] a:hover{text-decoration:underline !important;}
 </style>
 </head>
 <body>
@@ -125,7 +130,7 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
     [data-case] { display:flex !important; flex-direction:column !important; }
     [data-case] [data-arrow] { display:none !important; }
     [data-case] span[style*="Work Sans"] { min-height:1.25em; }
-    @media (max-width:640px) { #topo a[href="#case"] { display:block !important; width:100% !important; min-height:44px; box-sizing:border-box; text-align:center; } #topo [data-chat="1"] { margin-top:32px !important; } body [data-reply] { white-space:normal !important; min-height:34px; } body #case > div { background-size:calc(100% - 32px) 1px !important; background-position:16px 0 !important; } }
+    @media (max-width:640px) { #topo a[href="#cases"] { display:block !important; width:100% !important; min-height:44px; box-sizing:border-box; text-align:center; } #topo [data-chat="1"] { margin-top:32px !important; } body [data-reply] { white-space:normal !important; min-height:34px; } body #case > div { background-size:calc(100% - 32px) 1px !important; background-position:16px 0 !important; } }
     section[id] [style*="letter-spacing:0.16em; text-transform:uppercase; color:#222428"] { color:#5c5f66 !important; }
     [data-case] { align-items:flex-start !important; }
     [data-case] [data-arrow] { margin-top:calc(1.19rem + 6px) !important; }
@@ -146,28 +151,27 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
     <div style="max-width:1040px; margin:0 auto; padding:14px 32px; display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;">
       <a href="#topo" style="display:inline-flex; align-items:center; gap:10px; font-family:'Work Sans', system-ui, sans-serif; font-size:1.75rem; white-space:nowrap; flex-shrink:0; line-height:1; color:#222428; letter-spacing:0.01em;"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true" style="display:block; flex-shrink:0;"><path d="M10 8h44a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H26l-12 10v-10h-4a8 8 0 0 1-8-8V16a8 8 0 0 1 8-8z" fill="#222428"></path><circle cx="20" cy="29" r="4.5" fill="#fff"></circle><circle cx="32" cy="29" r="4.5" fill="#fff"></circle><circle cx="44" cy="29" r="4.5" fill="#fff"></circle></svg><span>Izabella Radichi</span></a>
       <nav style="display:flex; gap:24px; flex-wrap:wrap; align-items:center;">
-                <a href="#case" style="font-size:0.95rem; font-weight:500; color:#3b3e44; padding-bottom:3px; border-bottom:1px solid transparent; transition:color .2s, border-color .2s;" style-hover="color:#222428; border-color:#222428;">Cases</a>
-        <a href="sobre.html" style="font-size:0.95rem; font-weight:500; color:#3b3e44; padding-bottom:3px; border-bottom:1px solid transparent; transition:color .2s, border-color .2s;" style-hover="color:#222428; border-color:#222428;">Sobre</a>
-        <a href="#contato" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; font-size:0.88rem; font-weight:600; color:#222428; padding:7px 16px; white-space:nowrap; transition:border-color .2s, color .2s; display:inline-flex; align-items:center; justify-content:center; line-height:1; box-sizing:border-box; padding-top:0; padding-bottom:0; font-size:15px; font-weight:600; line-height:1; padding-left:20px; padding-right:20px;" style-hover="border-color:#222428; color:#222428;">Contato</a>
+                <a href="#contato" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; font-size:0.88rem; font-weight:600; color:#222428; padding:7px 16px; white-space:nowrap; transition:border-color .2s, color .2s; display:inline-flex; align-items:center; justify-content:center; line-height:1; box-sizing:border-box; padding-top:0; padding-bottom:0; font-size:15px; font-weight:600; line-height:1; padding-left:20px; padding-right:20px;" style-hover="border-color:#222428; color:#222428;">Contato</a>
       </nav>
     </div>
   </header>
 
   <section data-grid="1" id="topo" style="max-width:1040px; margin:0 auto; padding:40px 32px 36px; display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:28px 40px; align-items:center;">
     <div style="min-width:0;">
-      <div data-reveal="1" style="display:inline-flex; align-items:center; gap:10px; border:1px solid rgba(34,36,40,0.14); background:#ffffff; padding:8px 14px; border-radius:6px; margin-bottom:20px;">
+      <div style="display:inline-flex; align-items:center; gap:10px; border:1px solid rgba(34,36,40,0.14); background:#ffffff; padding:8px 14px; border-radius:6px; margin-bottom:20px;">
         <span style="width:8px; height:8px; background:#3f8a5a; display:block; flex-shrink:0;"></span>
         <span style="font-size:0.85rem; font-weight:600; color:#222428;">Aberta a novas oportunidades</span>
       </div>
-      <div class="lbl-caps" data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#5c5f66; margin:0 0 12px;">DESIGNER CONVERSACIONAL</div>
+      <div class="lbl-caps" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#5c5f66; margin:0 0 12px;">DESIGNER CONVERSACIONAL</div>
       <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:700; font-size:clamp(2rem,4.4vw,2rem); line-height:1.02; margin:0 0 20px; color:#222428; text-wrap:balance;">Ajudo pessoas a resolverem o que precisam, <em style="font-style:normal; font-weight:700; color:#a8523a;">com menos esforço.</em></h1>
-      <p data-reveal="1" style="font-size:1.05rem; line-height:1.7; color:#3b3e44; margin:0 0 18px; max-width:560px; text-wrap:pretty;">Designer Conversacional há 5 anos, criando fluxos e prompts para chatbots e agentes de IA. Antes disso, trabalhei com atendimento, turismo, suporte técnico e central de ajuda.</p>
-      <div data-reveal="1" style="display:flex; align-items:center; gap:12px; margin-bottom:24px;">
+      <p style="font-size:1.05rem; line-height:1.7; color:#3b3e44; margin:0 0 18px; max-width:560px; text-wrap:pretty;">Designer Conversacional há 5 anos, criando fluxos e prompts para chatbots e agentes de IA. Antes disso, trabalhei com atendimento, turismo, suporte técnico e central de ajuda.</p>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px;">
+        <a href="#cases" style="height:44px; box-sizing:border-box; border:1px solid #a8523a; border-radius:6px; background:#a8523a; color:#ffffff; padding:0 20px; font-size:15px; font-weight:600; display:inline-flex; align-items:center; justify-content:center; line-height:1; text-decoration:none; white-space:nowrap;">Ver cases</a>
+        <a href="sobre.html" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; background:#ffffff; color:#222428; padding:0 20px; font-size:15px; font-weight:600; display:inline-flex; align-items:center; justify-content:center; line-height:1; text-decoration:none; white-space:nowrap;">Sobre mim</a>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:24px;">
         <span style="width:7px; height:7px; background:#2f6b82; display:block; flex-shrink:0;"></span>
         <span style="font-size:0.95rem; font-weight:500; color:#5c5f66;">Belo Horizonte, MG · Remoto, híbrido ou presencial</span>
-      </div>
-      <div data-reveal="1" style="display:flex; gap:14px; flex-wrap:wrap;">
-        <a href="#case" style="height:44px; box-sizing:border-box; border:1px solid #a8523a; border-radius:6px; display:inline-block; white-space:nowrap; flex-shrink:0; background:#a8523a; color:#fff; padding:13px 24px; font-size:0.9rem; font-weight:700; display:inline-flex; align-items:center; justify-content:center; line-height:1; box-sizing:border-box; padding-top:0; padding-bottom:0; font-size:15px; font-weight:600; line-height:1; padding-left:20px; padding-right:20px;" style-hover="background:#a8523a; color:#fff;">Ver cases</a>
       </div>
     </div>
     <div data-chat="1" style="min-width:0; align-self:center; display:flex; flex-direction:column; gap:10px; max-width:360px;">
@@ -193,9 +197,9 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
     </div>
   </section>
 
-  <section id="case" style="scroll-margin-top:80px;">
+  <section id="cases" style="scroll-margin-top:80px;">
     <div style="max-width:1040px; margin:0 auto; padding:32px 32px;">
-      <div class="lbl-caps" data-reveal="1" style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:14px;">CASES</div>
+      <div class="lbl-caps" style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:14px;">CASES</div>
       <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:0 0 22px; color:#222428; text-wrap:pretty;">Alguns dos meus <em style="font-style:normal; color:#222428;">projetos</em></h2>
       <div data-case-grid="1" style="display:grid; gap:24px;">
         <a data-case="1" href="redesenhar-evoluir-criar.html" style="display:flex; align-items:center; gap:18px; padding:0; background:transparent; border:0; border-radius:0; color:#222428; transition:transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s;">
@@ -235,10 +239,10 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
   <section id="sobre" style="scroll-margin-top:80px; background:#f7f4f1;">
     <div data-sobre-grid="1" style="max-width:1040px; margin:0 auto; padding:32px 32px; display:grid; grid-template-columns:minmax(0,45fr) minmax(0,55fr); column-gap:48px; row-gap:24px;">
       <div style="grid-area:head; min-width:0; align-self:start;">
-        <div class="lbl-caps" data-reveal="1" style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:14px;">SOBRE</div>
+        <div class="lbl-caps" style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:14px;">SOBRE</div>
         <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:0; color:#222428; text-wrap:pretty;">Do atendimento ao <em style="font-style:normal; color:#222428;">design conversacional</em></h2>
       </div>
-      <div data-reveal="1" style="grid-area:tl; align-self:start; min-width:0; position:relative;">
+      <div style="grid-area:tl; align-self:start; min-width:0; position:relative;">
         <span aria-hidden="true" style="position:absolute; left:5.5px; top:11px; bottom:11px; width:1px; background:rgba(34,36,40,0.14);"></span>
         <ul style="list-style:none; margin:0; padding:0; position:relative; display:grid; grid-template-columns:12px max-content minmax(0,1fr); column-gap:16px; row-gap:18px;">
           <li style="grid-column:1 / -1; display:grid; grid-template-columns:subgrid; align-items:center;">
@@ -277,7 +281,7 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
   <section id="recomendacoes" style="scroll-margin-top:80px; background:transparent;">
     <div style="max-width:1040px; margin:0 auto; padding:32px 32px 20px; display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap;">
       <div>
-        <div class="lbl-caps" data-reveal="1" style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66;">RECOMENDAÇÕES</div>
+        <div class="lbl-caps" style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66;">RECOMENDAÇÕES</div>
         <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:14px 0 0; color:#222428; text-wrap:pretty;">Quem já trabalhou <em style="font-style:normal; color:#222428;">comigo</em></h2>
       </div>
     </div>
@@ -356,7 +360,7 @@ class Component extends DCLogic {
   startChat() {
     const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduce) { this.setState({ chatStep: 5 }); return; }
-    this._chatT = [1, 2, 3, 4, 5].map((s, i) => setTimeout(() => this.setState({ chatStep: s }), [80, 420, 640, 980, 1220][i]));
+    this._chatT = [1, 2, 3, 4, 5].map((s, i) => setTimeout(() => this.setState({ chatStep: s }), [0, 1200, 1201, 2400, 2500][i]));
   }
 
   resetChat() {
@@ -374,7 +378,7 @@ class Component extends DCLogic {
     const go = () => {
       if (r.href.charAt(0) === '#') {
         const el = document.querySelector(r.href);
-        if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 70, behavior: reduce ? 'auto' : 'smooth' });
+        if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 70, behavior: 'auto' });
         history.replaceState(null, '', r.href);
         this._replyT.push(setTimeout(() => this.resetChat(), 900));
       } else if (r.external) {
