@@ -51,10 +51,13 @@ h1,h2,h3,h1 *,h2 *,h3 *{font-style:normal !important;}
 h1{font-family:'Bricolage Grotesque',system-ui,sans-serif !important;font-weight:700 !important;font-size:32px !important;line-height:1.1 !important;}
 h2{font-family:'Bricolage Grotesque',system-ui,sans-serif !important;font-weight:700 !important;font-size:26px !important;line-height:1.15 !important;}
 h3{font-family:'Bricolage Grotesque',system-ui,sans-serif !important;font-weight:600 !important;font-size:17px !important;line-height:1.25 !important;}
-@media (max-width:640px){h1{font-size:28px !important;}h2{font-size:22px !important;}}
+@media (max-width:640px){h1{font-size:28px !important;}h2{font-size:22px !important;}section[style*="96px"]{padding-bottom:64px !important;margin-bottom:64px !important;}}
 a[style*="height:44px"]{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !important;font-weight:600 !important;line-height:1 !important;border-radius:6px !important;border:1px solid #222428 !important;background:#ffffff !important;color:#222428 !important;display:inline-flex !important;align-items:center !important;justify-content:center !important;text-align:center !important;padding-left:20px !important;padding-right:20px !important;}
 a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !important;color:#ffffff !important;border-color:#a8523a !important;}
 [style*="height:34px"]{font-size:14px !important;font-weight:600 !important;border-radius:6px !important;}
+figure figcaption{font-size:13px !important;color:#5c5f66 !important;line-height:1.5 !important;}
+.box30 div div{font-size:15px !important;line-height:1.6 !important;color:#3b3e44 !important;}
+footer[id="contato"]{border-top:1px solid rgba(34,36,40,0.12) !important;}
 </style>
 </head>
 <body>
@@ -141,7 +144,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
       </div>
     </div>
 
-    <div style="background:#ffffff; border:1px solid rgba(34,36,40,0.14); border-radius:8px; padding:32px 36px;">
+    <div class="box30" style="background:#f7f4f1; border:1px solid rgba(34,36,40,0.08); border-radius:8px; padding:24px;">
       <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:18px;">Em 30 segundos</div>
       <div style="display:grid; gap:12px;">
         <sc-for list="{{ summary }}" as="s" hint-placeholder-count="3">
@@ -213,7 +216,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
       <main style="max-width:680px;">
 
         <!-- CONTEXTO -->
-        <section id="contexto" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="contexto" style="scroll-margin-top:110px; margin-bottom:96px;">
           <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; color:#222428; margin:0 0 24px;">Contexto</h2>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">Quando entrei, a assistente atendia um shopping e existia só no Messenger, do Facebook. Quando saí, eram 18 shoppings, ela vivia no WhatsApp e tinha deixado de ser só NLP (intenções e entidades) para virar híbrida, com IA generativa.</p>
           <p style="font-size:1rem; line-height:1.8; margin:0;">Toda a infraestrutura que permitiu essa multiplicação foi trabalho de arquitetura. Este case é sobre o outro lado, que é o desenho das conversas.</p>
@@ -221,14 +224,14 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
         
 
         <!-- CANAL -->
-        <section id="canal" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="canal" style="scroll-margin-top:110px; margin-bottom:96px;">
           <div style="display:flex; align-items:baseline; gap:18px; margin:0 0 28px;">
             <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-size:28px; font-weight:700; line-height:1; color:#222428; flex-shrink:0;">01</span>
             <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; line-height:1.2; color:#222428; margin:0; text-wrap:pretty;">Redesenhar a estrutura para outro canal</h2>
           </div>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">A assistente nasceu no Messenger. Logo que eu entrei, ia passar a existir também no WhatsApp e foi preciso rever todo o fluxo, porque as duas plataformas não usam os mesmos templates. Foi o primeiro <b>redesenho</b> que fiz no projeto, mas longe de ser o único: ao longo do projeto, muita coisa foi revista e readequada.</p>
           <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; margin:8px 0 28px;">
-            <figure style="margin:0;">
+            <figure style="margin:0; background:#f7f4f1; border-radius:8px; padding:16px;">
               <div style="background:#f7f4f1; border-radius:8px; padding:18px;">
                 <div onClick="{{ playGif1 }}" style="position:relative; cursor:pointer; aspect-ratio:436/798; border-radius:8px; overflow:hidden;">
                   <img src="{{ gif1Src }}" alt="Fluxo de cinema no Messenger, com carrossel de filmes" loading="lazy" style="display:block; width:100%; height:100%; object-fit:cover;">
@@ -244,7 +247,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
               </div>
               <figcaption style="font-size:0.84rem; line-height:1.55; color:#5c5f66; margin-top:10px;">No Messenger: todas as opções de filmes ficam visíveis, com pôster, informações e ações, sem precisar tocar em nada.</figcaption>
             </figure>
-            <figure style="margin:0;">
+            <figure style="margin:0; background:#f7f4f1; border-radius:8px; padding:16px;">
               <div style="background:#f7f4f1; border-radius:8px; padding:18px;">
                 <div onClick="{{ playGif2 }}" style="position:relative; cursor:pointer; aspect-ratio:436/794; border-radius:8px; overflow:hidden;">
                   <img src="{{ gif2Src }}" alt="Fluxo de cinema no WhatsApp, com lista suspensa" loading="lazy" style="display:block; width:100%; height:100%; object-fit:cover;">
@@ -277,7 +280,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
         </section>
 
         <!-- EVOLUIR -->
-        <section id="evoluir" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="evoluir" style="scroll-margin-top:110px; margin-bottom:96px;">
           <div style="display:flex; align-items:baseline; gap:18px; margin:0 0 28px;">
             <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-size:28px; font-weight:700; line-height:1; color:#222428; flex-shrink:0;">02</span>
             <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; line-height:1.2; color:#222428; margin:0; text-wrap:pretty;">Evoluir o que já existia</h2>
@@ -285,11 +288,11 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
           <p style="font-size:1rem; line-height:1.8; margin:0 0 28px;">Nenhum dos fluxos que herdei chegou a 2025 do jeito que estava. Alguns exemplos do que <b>evoluiu </b>e por quê:</p>
 
           <div style="display:flex; justify-content:flex-end; margin-bottom:14px;">
-            <button onClick="{{ toggleAllEvo }}" style="background:transparent; border:1px solid #222428; color:#222428; font-family:'Work Sans', system-ui, sans-serif; font-size:0.86rem; font-weight:700; padding:9px 20px; border-radius:8px; cursor:pointer; transition:all .2s;" style-hover="border-color:#222428; color:#222428;">{{ evoToggleLabel }}</button>
+            <button onClick="{{ toggleAllEvo }}" style="background:transparent; border:1px solid #222428; color:#222428; font-family:'Work Sans', system-ui, sans-serif; font-size:14px; font-weight:600; height:34px; box-sizing:border-box; padding:0 16px; border-radius:6px; display:inline-flex; align-items:center; justify-content:center; line-height:1; cursor:pointer; transition:all .2s;" style-hover="border-color:#222428; color:#222428;">{{ evoToggleLabel }}</button>
           </div>
           <div style="display:grid; gap:16px;">
             <sc-for list="{{ evolutions }}" as="e" hint-placeholder-count="4">
-              <div style="background:#ffffff; border:1px solid rgba(34,36,40,0.14); border-radius:8px; overflow:hidden;">
+              <div style="background:#ffffff; border:1px solid rgba(34,36,40,0.12); border-radius:8px; overflow:hidden;">
                 <div onClick="{{ e.onToggle }}" style="display:flex; justify-content:space-between; align-items:center; gap:18px; padding:24px 30px; cursor:pointer;">
                   <span style="font-size:1rem; font-weight:800; color:#222428; line-height:1.4;">{{ e.title }}</span>
                   <span style="flex-shrink:0; width:34px; height:34px; border-radius:8px; background:#f7f4f1; display:flex; align-items:center; justify-content:center; line-height:1; font-size:0.95rem; color:#222428; transform:{{ e.chev }}; transition:transform .3s;">▾</span>
@@ -318,7 +321,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
         </section>
 
         <!-- CRIAR -->
-        <section id="criar" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="criar" style="scroll-margin-top:110px; margin-bottom:96px;">
           <div style="display:flex; align-items:baseline; gap:18px; margin:0 0 28px;">
             <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-size:28px; font-weight:700; line-height:1; color:#222428; flex-shrink:0;">03</span>
             <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; line-height:1.2; color:#222428; margin:0; text-wrap:pretty;">Criar o que não existia</h2>
@@ -334,8 +337,8 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
           <p style="font-size:1rem; line-height:1.8; margin:0 0 32px;">O maior deles é o que melhor representa esse trabalho: um fluxo em que a pessoa não só consulta, ela se inscreve em atividades, gerencia essa inscrição depois e ainda pode desfazê-la, inteira ou em parte. Duas coisas o tornaram o mais difícil que já desenhei.</p>
           <div style="display:grid; gap:18px;">
             <sc-for list="{{ hardParts }}" as="h" hint-placeholder-count="3">
-              <div style="background:#ffffff; border:1px solid rgba(34,36,40,0.14); border-radius:8px; padding:28px 32px; display:flex; gap:22px; align-items:flex-start;">
-                <div style="font-family:'Work Sans', system-ui, sans-serif; font-size:2.6rem; line-height:0.9; color:#222428; flex-shrink:0;">{{ h.num }}</div>
+              <div style="background:#f7f4f1; border:1px solid rgba(34,36,40,0.10); border-radius:8px; padding:20px; display:flex; gap:22px; align-items:flex-start;">
+                <div style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-weight:700; font-size:28px; line-height:1.15; color:#222428; flex-shrink:0;">{{ h.num }}</div>
                 <div>
                   <h3 style="font-size:1rem; font-weight:800; color:#222428; margin:0 0 10px;">{{ h.title }}</h3>
                   <p style="font-size:0.98rem; line-height:1.7; margin:0;">{{ h.text }}</p>
@@ -354,14 +357,14 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
 
         <div>
         <!-- DOCUMENTACAO -->
-        <section id="documentacao" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="documentacao" style="scroll-margin-top:110px; margin-bottom:96px;">
           <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; color:#222428; margin:0 0 24px; text-wrap:pretty;">Simular a conversa antes de ela existir</h2>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">Redesenhar, evoluir ou criar do zero: qualquer um dos três terminava do mesmo jeito, com o fluxo documentado antes de virar desenvolvimento.</p>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">E decisões como a do carrossel eram difíceis de explicar no papel. Falar que "vira uma lista suspensa" não deixa claro o que a pessoa perde, então eu precisava mostrar.</p>
           <p style="font-size:1.1rem; line-height:1.75; color:#222428; margin:0 0 24px; font-weight:600; text-wrap:pretty;">Só que fluxograma comunica lógica para quem é da área, e não para quem aprova.</p>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 32px;">Eu sempre documentei tudo no Figma, mas, nos casos mais complexos, comecei a criar também protótipos navegáveis de alta fidelidade, simulando a conversa exatamente como ela apareceria no canal.</p>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">Em vez de descobrir na homologação que uma parte do fluxo não fazia sentido ou não funcionaria na prática, a gente descobria ainda na aprovação, quando dava para refinar sem gerar retrabalho no desenvolvimento.</p>
-          <figure style="margin:0;">
+          <figure style="margin:0; background:#f7f4f1; border-radius:8px; padding:16px;">
             <div style="background:#f7f4f1; border-radius:8px; padding:20px;">
               <img onClick="{{ zoomFigma }}" src="redesenhar-evoluir-criar/03-figma-prototipo.png" alt="Protótipo de alta fidelidade no Figma com os caminhos possíveis da conversa" loading="lazy" style="display:block; width:100%; border-radius:8px; cursor:zoom-in;">
             </div>
@@ -371,7 +374,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
         
 
         <!-- CONTEUDO -->
-        <section id="conteudo" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="conteudo" style="scroll-margin-top:110px; margin-bottom:96px;">
           <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; color:#222428; margin:0 0 24px; text-wrap:pretty;">Desenhar para o que foge do controle</h2>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">Boa parte do que a assistente diz não está escrito no fluxo: o conteúdo é atualizado por outras equipes, fora da conversa. Ou seja, eu desenhava a conversa sem saber exatamente o que ela ia dizer.</p>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 26px;">Quando você não controla o conteúdo, precisa desenhar para todas as formas que ele pode assumir. E isso se soma ao que pode dar errado do outro lado da conversa:</p>
@@ -399,7 +402,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
 
 
         <!-- CURADORIA -->
-        <section id="curadoria" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="curadoria" style="scroll-margin-top:110px; margin-bottom:96px;">
           <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; color:#222428; margin:0 0 24px; text-wrap:pretty;">Ler o que a assistente não entendeu</h2>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">Parte do que estava dando errado eu descobria lendo as conversas.</p>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">O roadmap vinha do time de produto e dos stakeholders, mas parte do que eu levava para essas discussões saía de outro lugar.</p>
@@ -412,7 +415,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
         </div>
 
         <!-- RESULTADO -->
-        <section id="resultado" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="resultado" style="scroll-margin-top:110px; margin-bottom:96px;">
           <span style="display:block; font-size:0.78rem; font-weight:800; text-transform:uppercase; letter-spacing:0.14em; color:#222428; margin-bottom:12px;">2021 → 2025</span>
           <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; color:#222428; margin:0 0 24px;">O antes e depois</h2>
 
@@ -439,7 +442,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
         
 
         <!-- PAPEL -->
-        <section id="papel" style="scroll-margin-top:110px; margin-bottom:72px;">
+        <section id="papel" style="scroll-margin-top:110px; margin-bottom:96px;">
           <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; color:#222428; margin:0 0 28px;">Meu papel</h2>
           <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px;">
             <sc-for list="{{ role }}" as="r" hint-placeholder-count="4">
@@ -453,7 +456,7 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
         
 
         <!-- APRENDIZADO -->
-        <section id="aprendizado" style="scroll-margin-top:110px; margin-bottom:60px;">
+        <section id="aprendizado" style="scroll-margin-top:110px; margin-bottom:96px;">
           <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; color:#222428; margin:0 0 24px;">O que eu faria diferente</h2>
           <div style="background:#ffffff; border:1px solid rgba(34,36,40,0.14); border-radius:8px; padding:28px 32px; margin-bottom:28px;">
             <p style="font-size:1.15rem; line-height:1.7; margin:0; font-weight:700; color:#222428;">Daria mais espaço aos dados desde o começo.</p>
