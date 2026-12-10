@@ -3,8 +3,11 @@
 <head>
   <style>
     *{font-family:'Work Sans',system-ui,sans-serif !important; text-transform:none !important; letter-spacing:normal !important;}
-    h1{font-size:32px !important; line-height:1.15 !important; font-weight:700 !important;}
-    h2{font-size:24px !important; line-height:1.25 !important; font-weight:700 !important;}
+    h1{font-family:'Bricolage Grotesque', system-ui, sans-serif !important; font-size:32px !important; line-height:1.1 !important; letter-spacing:-0.02em !important; font-weight:700 !important;}
+    h2{font-family:'Bricolage Grotesque', system-ui, sans-serif !important; font-size:26px !important; line-height:1.15 !important; font-weight:700 !important;}
+    h1 em, h2 em{font-family:'Bricolage Grotesque', system-ui, sans-serif !important; font-weight:700 !important;}
+    [data-case] span[style*="font-size:16px"]{font-family:'Bricolage Grotesque', system-ui, sans-serif !important; font-size:17px !important; line-height:1.25 !important; font-weight:600 !important;}
+    @media (max-width:640px){ h1{font-size:28px !important;} h2{font-size:22px !important;} }
     h3{font-weight:600 !important;}
     p{font-size:14px !important; line-height:1.65 !important;}
   </style>
@@ -41,7 +44,7 @@
   <title>Sobre | Izabella Radichi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=family=Bricolage+Grotesque:wght@600;700&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <style>
     html { scroll-behavior: smooth; font-size: 14.5px; }
     body { margin:0; background:#ffffff; color:#222428; font-family:'Work Sans', system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
@@ -94,7 +97,7 @@
         <a href="index.html" style="font-size:0.95rem; font-weight:500; color:#222428; padding-bottom:3px; border-bottom:1px solid transparent; transition:border-color .2s;" style-hover="border-color:#222428;">← Início</a>
         <a href="index.html#case" style="font-size:0.95rem; font-weight:500; color:#3b3e44; padding-bottom:3px; border-bottom:1px solid transparent; transition:color .2s, border-color .2s;" style-hover="color:#222428; border-color:#222428;">Cases</a>
         <a href="sobre.html" style="font-size:0.95rem; font-weight:500; color:#3b3e44; padding-bottom:3px; border-bottom:1px solid transparent; transition:color .2s, border-color .2s;" style-hover="color:#222428; border-color:#222428;">Sobre</a>
-        <a href="#contato" style="font-size:0.88rem; font-weight:600; color:#222428; border:1px solid #222428; padding:7px 16px; border-radius:6px; white-space:nowrap; transition:border-color .2s, color .2s;" style-hover="border-color:#222428; color:#222428;">Contato</a>
+        <a href="#contato" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; font-size:0.88rem; font-weight:600; color:#222428; padding:7px 16px; white-space:nowrap; transition:border-color .2s, color .2s;" style-hover="border-color:#222428; color:#222428;">Contato</a>
       </nav>
     </div>
   </header>
@@ -105,7 +108,7 @@
         <span style="width:46px; height:2px; background:#2f6b82; display:block;"></span>
         <span style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428;">Sobre</span>
       </div>
-      <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(2.4rem,4.6vw,4rem); line-height:1.02; margin:0 0 18px; color:#222428;">Prazer, <em style="font-style:italic; color:#222428;">Izabella.</em></h1>
+      <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(2.4rem,4.6vw,4rem); line-height:1.02; margin:0 0 18px; color:#222428;">Prazer, <em style="font-style:normal; color:#222428;">Izabella.</em></h1>
       <p style="font-size:1.1rem; line-height:1.65; color:#222428; margin:0; max-width:680px; text-wrap:pretty;">Trabalho com tecnologia desde 2020. Antes disso, passei por call center, educação ambiental em parques, loja, turismo e emissão de passagens aéreas. Aqui estão as etapas desse caminho, as ferramentas que uso e o que já escrevi.</p>
       <a href="https://drive.google.com/file/d/1AcSt-jYdWibsrv8BCrk3hZ93xqoiMMYv/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display:inline-block; white-space:nowrap; flex-shrink:0; margin-top:32px; background:#ffffff; color:#222428; padding:15px 30px; font-size:0.88rem; font-weight:700;" style-hover="background:#ffffff; color:#222428;">Baixar currículo em PDF ↓</a>
       <div style="display:flex; flex-wrap:wrap; gap:0 28px; margin-top:28px;">
@@ -217,7 +220,7 @@
         <div data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428; margin-bottom:14px;">Artigos</div>
         <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:12px;">
           <sc-for list="{{ articles }}" as="a" hint-placeholder-count="4">
-            <a data-article="1" href="{{ a.url }}" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:20px; padding:18px 20px; background:#ffffff; border:1px solid #222428; border-radius:8px; color:#222428; transition:transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s;" style-hover="color:#222428; transform:translateY(-3px); box-shadow:0 8px 22px rgba(34,36,40,0.08);">
+            <a data-article="1" href="{{ a.url }}" target="_blank" rel="noopener noreferrer" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; display:flex; align-items:center; gap:20px; padding:18px 20px; background:#ffffff; color:#222428; transition:transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s;" style-hover="color:#222428; transform:translateY(-3px); box-shadow:0 8px 22px rgba(34,36,40,0.08);">
               <span style="flex:1 1 auto; min-width:0; display:block;">
                 <span style="display:block; font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.1rem; line-height:1.3;">{{ a.title }}<span data-arrow="1" style="font-family:'Work Sans', system-ui, sans-serif; font-size:1rem; color:#222428; margin-left:8px;">↗</span></span>
                 <span style="display:inline-block; font-size:0.8rem; font-weight:600; line-height:1.4; color:#3b3e44; background:#f7f4f1; padding:3px 10px; border-radius:999px; margin-top:8px;">{{ a.tag }}</span>
@@ -237,18 +240,18 @@ class Component extends DCLogic {
   state = { openJob: null };
 
   steps = [
-    { year: '2007 – 2020', title: 'Atendimento & operações', text: 'Call center, educação ambiental em parques, loja de shopping, turismo e emissão de passagens aéreas: contato direto com o cliente e resolução de problemas no dia a dia.', insight: '' },
+    { year: '2007 – 2020', title: 'Atendimento e operações', text: 'Call center, educação ambiental em parques, loja de shopping, turismo e emissão de passagens aéreas: contato direto com o cliente e resolução de problemas no dia a dia.', insight: '' },
     { year: '2020 – 2021', title: 'Suporte técnico', text: 'Diagnóstico de erros técnicos, análise de logs e colaboração com desenvolvimento para resolver casos complexos.', insight: 'Lendo logs, comecei a entender por que os sistemas falhavam.' },
-    { year: '2021', title: 'UX Writing & Tech Writing', text: 'Reestruturação de uma Central de Ajuda com mais de 1.000 artigos usando técnicas de UX Writing, e auditoria de qualidade dos atendimentos.', insight: 'Reescrevendo os artigos, comecei a escrever para evitar o chamado antes que ele chegasse.' },
-    { year: '2021 – 2026', title: 'Design conversacional & IA', text: 'Fluxos para chatbots e agentes de IA Generativa, unindo tudo o que aprendi sobre a jornada do usuário. Depois, participei da criação dos prompts e do manual de tom e voz de um agente de IA do setor de telefonia, além dos testes e da homologação.', insight: '' }
+    { year: '2021', title: 'UX Writing e Tech Writing', text: 'Reestruturação de uma Central de Ajuda com mais de 1.000 artigos usando técnicas de UX Writing, e auditoria de qualidade dos atendimentos.', insight: 'Reescrevendo os artigos, comecei a escrever para evitar o chamado antes que ele chegasse.' },
+    { year: '2021 – 2026', title: 'Design conversacional e IA', text: 'Fluxos para chatbots e agentes de IA Generativa, unindo tudo o que aprendi sobre a jornada do usuário. Depois, participei da criação dos prompts e do manual de tom e voz de um agente de IA do setor de telefonia, além dos testes e da homologação.', insight: '' }
   ];
 
   toolGroups = [
-    { name: 'Design & fluxos', items: ['Figma', 'Miro', 'Canva'] },
-    { name: 'Chatbots & canais', items: ['DialogFlow', 'WhatsApp Business'] },
+    { name: 'Design e fluxos', items: ['Figma', 'Miro', 'Canva'] },
+    { name: 'Chatbots e canais', items: ['DialogFlow', 'WhatsApp Business'] },
     { name: 'IA generativa', items: ['Google AI Studio', 'Gemini', 'ChatGPT', 'Claude', 'n8n'] },
-    { name: 'Atendimento & análise', items: ['Zendesk', 'Firebase'] },
-    { name: 'Gestão & testes', items: ['Jira', 'Postman', 'Azure'] }
+    { name: 'Atendimento e análise', items: ['Zendesk', 'Firebase'] },
+    { name: 'Gestão e testes', items: ['Jira', 'Postman', 'Azure'] }
   ];
 
   articles = [
@@ -399,14 +402,14 @@ class Component extends DCLogic {
   ];
 
   courseGroups = [
-    { name: 'Design conversacional & escrita', items: [
+    { name: 'Design conversacional e escrita', items: [
       { name: 'Curadoria Técnica de chatbot com IA/NLU', org: "Let's Bot" },
       { name: 'Introdução a IA e Apps Conversacionais', org: 'Blip' },
       { name: 'UX Writing: Microcopy e Conteúdo para Experiência do Usuário', org: 'EBAC' },
       { name: 'UX Writing, linguagem acessível e inclusiva na prática', org: 'EBAC' },
       { name: 'Tech Writing e Inteligência Artificial', org: 'Escola de Conteúdo' }
     ] },
-    { name: 'IA, automação & dados', items: [
+    { name: 'IA, automação e dados', items: [
       { name: 'Agentes de IA, Princípios e Fundamentos', org: 'Udemy' },
       { name: 'IA Generativa, LLMs e Agentes de IA na Prática', org: 'Udemy' },
       { name: 'Trilha n8n', org: 'AI Academy Luiza Sangalli' },

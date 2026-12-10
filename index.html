@@ -3,9 +3,13 @@
 <head>
   <style>
     *{font-family:'Work Sans',system-ui,sans-serif !important; text-transform:none !important; letter-spacing:normal !important;}
-    h1{font-size:32px !important; line-height:1.15 !important; font-weight:700 !important;}
-    h2{font-size:24px !important; line-height:1.25 !important; font-weight:700 !important;}
+    h1{font-family:'Bricolage Grotesque', system-ui, sans-serif !important; font-size:32px !important; line-height:1.1 !important; letter-spacing:-0.02em !important; font-weight:700 !important;}
+    h2{font-family:'Bricolage Grotesque', system-ui, sans-serif !important; font-size:26px !important; line-height:1.15 !important; font-weight:700 !important;}
+    h1 em, h2 em{font-family:'Bricolage Grotesque', system-ui, sans-serif !important; font-weight:700 !important;}
+    [data-case] span[style*="font-size:16px"]{font-family:'Bricolage Grotesque', system-ui, sans-serif !important; font-size:17px !important; line-height:1.25 !important; font-weight:600 !important;}
+    @media (max-width:640px){ h1{font-size:28px !important;} h2{font-size:22px !important;} }
     h3{font-weight:600 !important;}
+    .lbl-caps{font-size:12px !important; font-weight:600 !important; letter-spacing:0.08em !important; text-transform:uppercase !important; color:#5c5f66 !important;}
     p{font-size:14px !important; line-height:1.65 !important;}
   </style>
 <meta charset="utf-8">
@@ -39,10 +43,10 @@
 <body>
 <x-dc>
 <helmet>
-  <title>Izabella Radichi · Designer Conversacional &amp; UX Writer</title>
+  <title>Izabella Radichi · Designer Conversacional e UX Writer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=family=Bricolage+Grotesque:wght@600;700&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <style>
     html { scroll-behavior: smooth; font-size: 14.5px; }
     body { margin:0; background:#ffffff; color:#222428; font-family:'Work Sans', system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
@@ -102,7 +106,7 @@
     [data-case] { display:flex !important; flex-direction:column !important; }
     [data-case] [data-arrow] { display:none !important; }
     [data-case] span[style*="Work Sans"] { min-height:1.25em; }
-    @media (max-width:640px) { #topo a[href="#case"] { display:block !important; width:100% !important; min-height:44px; box-sizing:border-box; text-align:center; } #topo [data-chat="1"] { margin-top:32px !important; } body [data-reply] { white-space:normal !important; min-height:44px; } body #case > div { background-size:calc(100% - 32px) 1px !important; background-position:16px 0 !important; } }
+    @media (max-width:640px) { #topo a[href="#case"] { display:block !important; width:100% !important; min-height:44px; box-sizing:border-box; text-align:center; } #topo [data-chat="1"] { margin-top:32px !important; } body [data-reply] { white-space:normal !important; min-height:34px; } body #case > div { background-size:calc(100% - 32px) 1px !important; background-position:16px 0 !important; } }
     section[id] [style*="letter-spacing:0.16em; text-transform:uppercase; color:#222428"] { color:#5c5f66 !important; }
     [data-case] { align-items:flex-start !important; }
     [data-case] [data-arrow] { margin-top:calc(1.19rem + 6px) !important; }
@@ -125,7 +129,7 @@
       <nav style="display:flex; gap:24px; flex-wrap:wrap; align-items:center;">
                 <a href="#case" style="font-size:0.95rem; font-weight:500; color:#3b3e44; padding-bottom:3px; border-bottom:1px solid transparent; transition:color .2s, border-color .2s;" style-hover="color:#222428; border-color:#222428;">Cases</a>
         <a href="sobre.html" style="font-size:0.95rem; font-weight:500; color:#3b3e44; padding-bottom:3px; border-bottom:1px solid transparent; transition:color .2s, border-color .2s;" style-hover="color:#222428; border-color:#222428;">Sobre</a>
-        <a href="#contato" style="font-size:0.88rem; font-weight:600; color:#222428; border:1px solid #222428; padding:7px 16px; border-radius:6px; white-space:nowrap; transition:border-color .2s, color .2s;" style-hover="border-color:#222428; color:#222428;">Contato</a>
+        <a href="#contato" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; font-size:0.88rem; font-weight:600; color:#222428; padding:7px 16px; white-space:nowrap; transition:border-color .2s, color .2s;" style-hover="border-color:#222428; color:#222428;">Contato</a>
       </nav>
     </div>
   </header>
@@ -136,15 +140,15 @@
         <span style="width:8px; height:8px; background:#3f8a5a; display:block; flex-shrink:0;"></span>
         <span style="font-size:0.85rem; font-weight:600; color:#222428;">Aberta a novas oportunidades</span>
       </div>
-      <div data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#5c5f66; margin:0 0 12px;">Designer Conversacional</div>
-      <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:700; font-size:clamp(2rem,4.4vw,2rem); line-height:1.02; margin:0 0 20px; color:#222428; text-wrap:balance;">Ajudo pessoas a resolverem o que precisam, <em style="font-style:italic; color:#a8523a;">com menos esforço.</em></h1>
+      <div class="lbl-caps" data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#5c5f66; margin:0 0 12px;">Designer Conversacional</div>
+      <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:700; font-size:clamp(2rem,4.4vw,2rem); line-height:1.02; margin:0 0 20px; color:#222428; text-wrap:balance;">Ajudo pessoas a resolverem o que precisam, <em style="font-style:normal; font-weight:700; color:#a8523a;">com menos esforço.</em></h1>
       <p data-reveal="1" style="font-size:1.05rem; line-height:1.7; color:#3b3e44; margin:0 0 18px; max-width:560px; text-wrap:pretty;">Designer Conversacional há 5 anos, criando fluxos e prompts para chatbots e agentes de IA. Antes disso, trabalhei com atendimento, turismo, suporte técnico e central de ajuda.</p>
       <div data-reveal="1" style="display:flex; align-items:center; gap:12px; margin-bottom:24px;">
         <span style="width:7px; height:7px; background:#2f6b82; display:block; flex-shrink:0;"></span>
         <span style="font-size:0.95rem; font-weight:500; color:#5c5f66;">Belo Horizonte, MG · Remoto, híbrido ou presencial</span>
       </div>
       <div data-reveal="1" style="display:flex; gap:14px; flex-wrap:wrap;">
-        <a href="#case" style="display:inline-block; white-space:nowrap; flex-shrink:0; background:#a8523a; color:#fff; padding:13px 24px; border-radius:6px; font-size:0.9rem; font-weight:700;" style-hover="background:#a8523a; color:#fff;">Ver cases</a>
+        <a href="#case" style="height:44px; box-sizing:border-box; border:1px solid #a8523a; border-radius:6px; display:inline-block; white-space:nowrap; flex-shrink:0; background:#a8523a; color:#fff; padding:13px 24px; font-size:0.9rem; font-weight:700;" style-hover="background:#a8523a; color:#fff;">Ver cases</a>
       </div>
     </div>
     <div data-chat="1" style="min-width:0; align-self:center; display:flex; flex-direction:column; gap:10px; max-width:360px;">
@@ -163,7 +167,7 @@
       <sc-if value="{{ chatShowReplies }}" hint-placeholder-val="{{ true }}">
         <div data-chat-in="1" style="display:flex; flex-wrap:wrap; gap:8px; margin-top:4px;">
           <sc-for list="{{ chatReplies }}" as="r" hint-placeholder-count="3">
-            <a href="{{ r.href }}" target="{{ r.target }}" rel="noopener noreferrer" onClick="{{ r.onClick }}" data-reply="1" style="display:inline-block; white-space:nowrap; border:1px solid #222428; color:#222428; background:#ffffff; padding:12px 18px; min-height:44px; border-radius:999px; font-size:0.9rem; font-weight:600; transition:background .2s, color .2s;">{{ r.label }}</a>
+            <a href="{{ r.href }}" target="{{ r.target }}" rel="noopener noreferrer" onClick="{{ r.onClick }}" data-reply="1" style="height:34px; padding:0 14px; font-size:13px; border:1px solid #222428; border-radius:6px; box-sizing:border-box; color:#222428; display:inline-block; white-space:nowrap; color:#222428; background:#ffffff; font-weight:600; transition:background .2s, color .2s;">{{ r.label }}</a>
           </sc-for>
         </div>
       </sc-if>
@@ -172,8 +176,8 @@
 
   <section id="case" style="scroll-margin-top:80px;">
     <div style="max-width:1040px; margin:0 auto; padding:32px 32px;">
-      <div data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428; margin-bottom:14px;">Cases</div>
-      <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:0 0 22px; color:#222428; text-wrap:pretty;">Alguns dos meus <em style="font-style:italic; color:#222428;">projetos</em></h2>
+      <div class="lbl-caps" data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428; margin-bottom:14px;">Cases</div>
+      <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:0 0 22px; color:#222428; text-wrap:pretty;">Alguns dos meus <em style="font-style:normal; color:#222428;">projetos</em></h2>
       <div data-case-grid="1" style="display:grid; gap:24px;">
         <a data-case="1" href="redesenhar-evoluir-criar.html" style="display:flex; align-items:center; gap:18px; padding:0; background:transparent; border:0; border-radius:0; color:#222428; transition:transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s;">
           
@@ -183,18 +187,18 @@
             <span style="display:block; font-size:0.92rem; line-height:1.6; color:#3b3e44; margin-top:6px;">Os fluxos de uma assistente conversacional que passou de 1 para 18 shoppings entre 2021 e 2025, e as melhorias que surgiram lendo as conversas reais.</span>
             
           </span>
-          <span data-arrow="1" style="font-size:1rem; color:#222428; flex-shrink:0; margin-left:auto;">→</span>
-        </a>
+          
+        <span data-case-link="1" style="display:inline-block; margin-top:auto; padding-top:16px; color:#2f6b82; font-weight:600; font-size:14px; line-height:1.4; text-decoration:underline; text-underline-offset:4px; text-decoration-color:#2f6b82;">Ver case →</span></a>
         <a data-case="1" href="squadtrip.html" style="display:flex; align-items:center; gap:18px; padding:0; background:transparent; border:0; border-radius:0; color:#222428; transition:transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s;">
           
           <span style="flex:1; min-width:0;">
-            <span style="display:block; font-size:0.85rem; line-height:1.4; color:#5c5f66; margin-bottom:6px;">Produto com IA · Projeto pessoal</span>
+            <span style="display:block; font-size:0.85rem; line-height:1.4; color:#5c5f66; margin-bottom:6px;">Produto com IA · Projeto de estudo</span>
             <span style="display:block; font-family:'Work Sans', system-ui, sans-serif; font-size:16px; line-height:1.3; font-weight:600; color:#222428; transition:color .2s;" style-hover="color:#222428;">SquadTrip</span>
             <span style="display:block; font-size:0.92rem; line-height:1.6; color:#3b3e44; margin-top:6px;">Uma aplicação web para planejar viagens em grupo, criada com IA a partir de conversa em linguagem natural.</span>
             
           </span>
-          <span data-arrow="1" style="font-size:1rem; color:#222428; flex-shrink:0; margin-left:auto;">→</span>
-        </a>
+          
+        <span data-case-link="1" style="display:inline-block; margin-top:auto; padding-top:16px; color:#2f6b82; font-weight:600; font-size:14px; line-height:1.4; text-decoration:underline; text-underline-offset:4px; text-decoration-color:#2f6b82;">Ver case →</span></a>
         <a data-case="1" href="uaibot.html" style="display:flex; align-items:center; gap:18px; padding:0; background:transparent; border:0; border-radius:0; color:#222428; transition:transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s;">
           
           <span style="flex:1; min-width:0;">
@@ -203,8 +207,8 @@
             <span style="display:block; font-size:0.92rem; line-height:1.6; color:#3b3e44; margin-top:6px;">Chatbot de turismo com RAG, feito no n8n com OpenAI e Telegram.</span>
             
           </span>
-          <span data-arrow="1" style="font-size:1rem; color:#222428; flex-shrink:0; margin-left:auto;">→</span>
-        </a>
+          
+        <span data-case-link="1" style="display:inline-block; margin-top:auto; padding-top:16px; color:#2f6b82; font-weight:600; font-size:14px; line-height:1.4; text-decoration:underline; text-underline-offset:4px; text-decoration-color:#2f6b82;">Ver case →</span></a>
       </div>
     </div>
   </section>
@@ -212,8 +216,8 @@
   <section id="sobre" style="scroll-margin-top:80px; background:#f7f4f1;">
     <div data-sobre-grid="1" style="max-width:1040px; margin:0 auto; padding:32px 32px; display:grid; grid-template-columns:minmax(0,45fr) minmax(0,55fr); column-gap:48px; row-gap:24px;">
       <div style="grid-area:head; min-width:0; align-self:start;">
-        <div data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428; margin-bottom:14px;">Sobre</div>
-        <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:0; color:#222428; text-wrap:pretty;">Do atendimento ao <em style="font-style:italic; color:#222428;">design conversacional</em></h2>
+        <div class="lbl-caps" data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428; margin-bottom:14px;">Sobre</div>
+        <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:0; color:#222428; text-wrap:pretty;">Do atendimento ao <em style="font-style:normal; color:#222428;">design conversacional</em></h2>
       </div>
       <div data-reveal="1" style="grid-area:tl; align-self:start; min-width:0; position:relative;">
         <span aria-hidden="true" style="position:absolute; left:5.5px; top:11px; bottom:11px; width:1px; background:rgba(34,36,40,0.14);"></span>
@@ -221,32 +225,32 @@
           <li style="grid-column:1 / -1; display:grid; grid-template-columns:subgrid; align-items:center;">
             <span style="width:12px; height:12px; border-radius:50%; background:#a8523a; display:block; position:relative; z-index:1; box-shadow:0 0 0 3px #ffffff;"></span>
             <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:17px; line-height:1.3; color:#222428; white-space:nowrap; padding-right:4px;">2007 – 2011</span>
-            <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Call center & educação ambiental</span>
+            <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Call center e educação ambiental</span>
           </li>
           <li style="grid-column:1 / -1; display:grid; grid-template-columns:subgrid; align-items:center;">
             <span style="width:12px; height:12px; border-radius:50%; background:#a8523a; display:block; position:relative; z-index:1; box-shadow:0 0 0 3px #ffffff;"></span>
             <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:17px; line-height:1.3; color:#222428; white-space:nowrap; padding-right:4px;">2012 – 2020</span>
-            <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Turismo & emissão aérea</span>
+            <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Turismo e emissão aérea</span>
           </li>
           <li style="grid-column:1 / -1; display:grid; grid-template-columns:subgrid; align-items:center;">
             <span style="width:12px; height:12px; border-radius:50%; background:#a8523a; display:block; position:relative; z-index:1; box-shadow:0 0 0 3px #ffffff;"></span>
             <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:17px; line-height:1.3; color:#222428; white-space:nowrap; padding-right:4px;">2020 – 2021</span>
-            <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Suporte técnico & central de ajuda</span>
+            <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Suporte técnico e central de ajuda</span>
           </li>
           <li style="grid-column:1 / -1; display:grid; grid-template-columns:subgrid; align-items:center;">
             <span style="width:12px; height:12px; border-radius:50%; background:#a8523a; display:block; position:relative; z-index:1; box-shadow:0 0 0 3px #ffffff;"></span>
             <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:17px; line-height:1.3; color:#222428; white-space:nowrap; padding-right:4px;">2021 – 2026</span>
-            <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Design conversacional & IA</span>
+            <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Design conversacional e IA</span>
           </li>
           <li style="grid-column:1 / -1; display:grid; grid-template-columns:subgrid; align-items:center;">
             <span data-live-dot="1" style="width:12px; height:12px; border-radius:50%; background:#3f8a5a; display:block; position:relative; z-index:1; box-shadow:0 0 0 4px rgba(63,138,90,0.2);"></span>
-            <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:17px; line-height:1.3; color:#222428; font-style:italic;">Hoje</span>
+            <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:17px; line-height:1.3; color:#222428; font-style:normal;">Hoje</span>
             <span style="font-size:14px; line-height:1.4; color:#3b3e44;">Aberta a novas oportunidades</span>
           </li>
         </ul>
       </div>
       <div style="grid-area:btn; align-self:start;">
-        <a href="sobre.html" style="display:inline-block; white-space:nowrap; border:1px solid #222428; color:#222428; padding:11px 22px; border-radius:6px; font-size:0.85rem; font-weight:700;" style-hover="border-color:#222428; color:#222428;">Ver trajetória completa →</a>
+        <a href="sobre.html" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; display:inline-block; white-space:nowrap; color:#222428; padding:11px 22px; font-size:0.85rem; font-weight:700;" style-hover="border-color:#222428; color:#222428;">Ver trajetória completa →</a>
       </div>
     </div>
   </section>
@@ -254,8 +258,8 @@
   <section id="recomendacoes" style="scroll-margin-top:80px; background:transparent;">
     <div style="max-width:1040px; margin:0 auto; padding:32px 32px 20px; display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap;">
       <div>
-        <div data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428;">Recomendações</div>
-        <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:14px 0 0; color:#222428; text-wrap:pretty;">Quem já trabalhou <em style="font-style:italic; color:#222428;">comigo</em></h2>
+        <div class="lbl-caps" data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428;">Recomendações</div>
+        <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(1.3rem,1.8vw,1.5rem); line-height:1.15; margin:14px 0 0; color:#222428; text-wrap:pretty;">Quem já trabalhou <em style="font-style:normal; color:#222428;">comigo</em></h2>
       </div>
     </div>
     <div style="max-width:1040px; margin:0 auto; padding:0 32px 40px; display:grid; gap:20px; justify-items:start;">
@@ -270,7 +274,7 @@
             </figure>
           </sc-for>
       </div>
-      <a href="https://www.linkedin.com/in/izabellaradichi/details/recommendations/" target="_blank" rel="noopener noreferrer" data-reply="1" style="display:inline-block; white-space:normal; text-align:left; border:1px solid #222428; color:#222428; background:#ffffff; padding:8px 16px; border-radius:999px; font-size:0.9rem; font-weight:600; transition:background .2s, color .2s;">Ver todas as recomendações no LinkedIn ↗</a>
+      <a href="https://www.linkedin.com/in/izabellaradichi/details/recommendations/" target="_blank" rel="noopener noreferrer" data-reply="1" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; display:inline-block; white-space:normal; text-align:left; color:#222428; background:#ffffff; padding:8px 16px; font-size:0.9rem; font-weight:600; transition:background .2s, color .2s;">Ver todas as recomendações no LinkedIn ↗</a>
     </div>
   </section>
 
@@ -283,18 +287,18 @@ class Component extends DCLogic {
   state = { openJob: null, chatStep: 0, chatSent: '', chatPhase: 0, chatAnswer: '' };
 
   steps = [
-    { year: '2007 – 2020', title: 'Atendimento & operações', text: 'Call center, educação ambiental em parques, loja de shopping, turismo e emissão de passagens aéreas: contato direto com o cliente e resolução de problemas no dia a dia.', insight: '' },
+    { year: '2007 – 2020', title: 'Atendimento e operações', text: 'Call center, educação ambiental em parques, loja de shopping, turismo e emissão de passagens aéreas: contato direto com o cliente e resolução de problemas no dia a dia.', insight: '' },
     { year: '2020 – 2021', title: 'Suporte técnico', text: 'Diagnóstico de erros técnicos, análise de logs e colaboração com desenvolvimento para resolver casos complexos.', insight: 'Lendo logs, comecei a entender por que os sistemas falhavam.' },
-    { year: '2021', title: 'UX Writing & Tech Writing', text: 'Reestruturação de uma Central de Ajuda com mais de 1.000 artigos usando técnicas de UX Writing, e auditoria de qualidade dos atendimentos.', insight: 'Reescrevendo os artigos, comecei a escrever para evitar o chamado antes que ele chegasse.' },
-    { year: '2021 – 2026', title: 'Design conversacional & IA', text: 'Fluxos para chatbots e agentes de IA Generativa, unindo tudo o que aprendi sobre a jornada do usuário. Depois, participei da criação dos prompts e do manual de tom e voz de um agente de IA do setor de telefonia, além dos testes e da homologação.', insight: '' }
+    { year: '2021', title: 'UX Writing e Tech Writing', text: 'Reestruturação de uma Central de Ajuda com mais de 1.000 artigos usando técnicas de UX Writing, e auditoria de qualidade dos atendimentos.', insight: 'Reescrevendo os artigos, comecei a escrever para evitar o chamado antes que ele chegasse.' },
+    { year: '2021 – 2026', title: 'Design conversacional e IA', text: 'Fluxos para chatbots e agentes de IA Generativa, unindo tudo o que aprendi sobre a jornada do usuário. Depois, participei da criação dos prompts e do manual de tom e voz de um agente de IA do setor de telefonia, além dos testes e da homologação.', insight: '' }
   ];
 
   toolGroups = [
-    { name: 'Design & fluxos', items: ['Figma', 'Miro', 'Canva'] },
-    { name: 'Chatbots & canais', items: ['DialogFlow', 'WhatsApp Business'] },
+    { name: 'Design e fluxos', items: ['Figma', 'Miro', 'Canva'] },
+    { name: 'Chatbots e canais', items: ['DialogFlow', 'WhatsApp Business'] },
     { name: 'IA generativa', items: ['Google AI Studio', 'Gemini', 'ChatGPT', 'Claude', 'n8n'] },
-    { name: 'Atendimento & análise', items: ['Zendesk', 'Firebase'] },
-    { name: 'Gestão & testes', items: ['Jira', 'Postman', 'Azure'] }
+    { name: 'Atendimento e análise', items: ['Zendesk', 'Firebase'] },
+    { name: 'Gestão e testes', items: ['Jira', 'Postman', 'Azure'] }
   ];
 
   articles = [
