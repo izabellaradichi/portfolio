@@ -58,6 +58,8 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
 figure figcaption{font-size:13px !important;color:#5c5f66 !important;line-height:1.5 !important;}
 .box30 div div{font-size:15px !important;line-height:1.6 !important;color:#3b3e44 !important;}
 footer[id="contato"]{border-top:1px solid rgba(34,36,40,0.12) !important;}
+@media (max-width:640px){.outros-grid{grid-template-columns:1fr !important;}}
+h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !important;font-weight:600 !important;line-height:1.4 !important;}
 </style>
 </head>
 <body>
@@ -483,12 +485,20 @@ footer[id="contato"]{border-top:1px solid rgba(34,36,40,0.12) !important;}
   <!-- BACK TO TOP -->
   <a href="#" aria-label="Voltar ao início" style="position:fixed; bottom:24px; right:24px; z-index:100; width:44px; height:44px; border-radius:8px; background:rgba(255,255,255,0.94); backdrop-filter:blur(10px); box-shadow:0 6px 18px rgba(0,0,0,0.15); display:flex; align-items:center; justify-content:center; color:#222428; font-size:1.1rem; text-decoration:none; opacity:0.75; transition:opacity .25s, transform .25s;" style-hover="opacity:1; transform:translateY(-3px);">↑</a>
 
-  <section style="border-top:1px solid rgba(34,36,40,0.12);">
-    <div style="max-width:1040px; margin:0 auto; padding:32px 32px; display:flex; justify-content:space-between; align-items:baseline; gap:24px 40px; flex-wrap:wrap;">
-      <span style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66;">Outros cases</span>
-      <div style="display:flex; gap:20px 40px; flex-wrap:wrap;">
-        <a href="uaibot.html" style="font-family:'Work Sans', system-ui, sans-serif; font-size:1.35rem; color:#222428;">Uai<em style="font-style:normal; color:#222428;">Bot</em> →</a>
-        <a href="squadtrip.html" style="font-family:'Work Sans', system-ui, sans-serif; font-size:1.35rem; color:#222428;">Squad<em style="font-style:normal; color:#222428;">Trip</em> →</a>
+  <section style="border-top:1px solid rgba(34,36,40,0.12); margin-top:64px;">
+    <div style="max-width:1040px; margin:0 auto; padding:32px 32px 40px;">
+      <span style="display:block; font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:20px;">Outros cases</span>
+      <div class="outros-grid" style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px;">
+        <a href="squadtrip.html" style="display:flex; flex-direction:column; text-decoration:none; color:#222428; border:1px solid rgba(34,36,40,0.1); border-radius:8px; padding:20px; background:#ffffff;">
+          <span style="font-size:12px; color:#5c5f66; line-height:1.4; margin-bottom:8px;">Produto com IA · Projeto de estudo</span>
+          <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-weight:600; font-size:17px; line-height:1.25; color:#222428;">SquadTrip</span>
+          <span style="margin-top:auto; padding-top:16px; color:#2f6b82; font-weight:600; font-size:14px; line-height:1.4; text-decoration:underline;">Ver case →</span>
+        </a>
+        <a href="uaibot.html" style="display:flex; flex-direction:column; text-decoration:none; color:#222428; border:1px solid rgba(34,36,40,0.1); border-radius:8px; padding:20px; background:#ffffff;">
+          <span style="font-size:12px; color:#5c5f66; line-height:1.4; margin-bottom:8px;">Projeto de estudo</span>
+          <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-weight:600; font-size:17px; line-height:1.25; color:#222428;">Uai<em style="font-style:normal;">Bot</em></span>
+          <span style="margin-top:auto; padding-top:16px; color:#2f6b82; font-weight:600; font-size:14px; line-height:1.4; text-decoration:underline;">Ver case →</span>
+        </a>
       </div>
     </div>
   </section>

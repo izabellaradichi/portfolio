@@ -58,6 +58,8 @@ a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !importa
 figure figcaption{font-size:13px !important;color:#5c5f66 !important;line-height:1.5 !important;}
 .box30 div div{font-size:15px !important;line-height:1.6 !important;color:#3b3e44 !important;}
 footer[id="contato"]{border-top:1px solid rgba(34,36,40,0.12) !important;}
+@media (max-width:640px){.outros-grid{grid-template-columns:1fr !important;}}
+h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !important;font-weight:600 !important;line-height:1.4 !important;}
 </style>
 </head>
 <body>
@@ -187,7 +189,7 @@ footer[id="contato"]{border-top:1px solid rgba(34,36,40,0.12) !important;}
             <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px;">
               <sc-for list="{{ p.items }}" as="it" hint-placeholder-count="3">
                 <div style="background:#ffffff; border:1px solid rgba(34,36,40,0.14); border-radius:8px; padding:20px 22px;">
-                  <div style="font-size:0.78rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#5c5f66; margin-bottom:10px;">{{ it.lead }}</div>
+                  <div style="font-family:'Work Sans', system-ui, sans-serif; font-size:15px; font-weight:600; line-height:1.4; letter-spacing:normal; text-transform:none; color:#222428; margin-bottom:10px;">{{ it.lead }}</div>
                   <p style="font-size:0.95rem; line-height:1.65; color:#3b3e44; margin:0;">{{ it.text }}</p>
                 </div>
               </sc-for>
@@ -225,12 +227,20 @@ footer[id="contato"]{border-top:1px solid rgba(34,36,40,0.12) !important;}
       </div>
   </section>
 
-  <section style="border-top:1px solid rgba(34,36,40,0.12);">
-    <div style="max-width:1040px; margin:0 auto; padding:32px 32px; display:flex; justify-content:space-between; align-items:baseline; gap:24px 40px; flex-wrap:wrap;">
-      <span style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66;">Outros cases</span>
-      <div style="display:flex; gap:20px 40px; flex-wrap:wrap;">
-        <a href="redesenhar-evoluir-criar.html" style="font-family:'Work Sans', system-ui, sans-serif; font-size:1.35rem; color:#222428;" style-hover="color:#222428;">Chatbot de uma rede de shoppings →</a>
-        <a href="uaibot.html" style="font-family:'Work Sans', system-ui, sans-serif; font-size:1.35rem; color:#222428;" style-hover="color:#222428;">Uai<em style="font-style:normal; color:#222428;">Bot</em> →</a>
+  <section style="border-top:1px solid rgba(34,36,40,0.12); margin-top:64px;">
+    <div style="max-width:1040px; margin:0 auto; padding:32px 32px 40px;">
+      <span style="display:block; font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:20px;">Outros cases</span>
+      <div class="outros-grid" style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px;">
+        <a href="redesenhar-evoluir-criar.html" style="display:flex; flex-direction:column; text-decoration:none; color:#222428; border:1px solid rgba(34,36,40,0.1); border-radius:8px; padding:20px; background:#ffffff;">
+          <span style="font-size:12px; color:#5c5f66; line-height:1.4; margin-bottom:8px;">Case real · Design conversacional</span>
+          <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-weight:600; font-size:17px; line-height:1.25; color:#222428;">Chatbot de uma rede de shoppings</span>
+          <span style="margin-top:auto; padding-top:16px; color:#2f6b82; font-weight:600; font-size:14px; line-height:1.4; text-decoration:underline;">Ver case →</span>
+        </a>
+        <a href="uaibot.html" style="display:flex; flex-direction:column; text-decoration:none; color:#222428; border:1px solid rgba(34,36,40,0.1); border-radius:8px; padding:20px; background:#ffffff;">
+          <span style="font-size:12px; color:#5c5f66; line-height:1.4; margin-bottom:8px;">Projeto de estudo</span>
+          <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-weight:600; font-size:17px; line-height:1.25; color:#222428;">Uai<em style="font-style:normal;">Bot</em></span>
+          <span style="margin-top:auto; padding-top:16px; color:#2f6b82; font-weight:600; font-size:14px; line-height:1.4; text-decoration:underline;">Ver case →</span>
+        </a>
       </div>
     </div>
   </section>
