@@ -168,6 +168,7 @@ footer[id="contato"] a:hover{text-decoration:underline !important;}
       <div style="display:flex; gap:12px; flex-wrap:wrap; margin:0 0 24px;">
         <a href="#cases" style="height:44px; box-sizing:border-box; border:1px solid #a8523a; border-radius:6px; background:#a8523a; color:#ffffff; padding:0 20px; font-size:15px; font-weight:600; display:inline-flex; align-items:center; justify-content:center; line-height:1; text-decoration:none; white-space:nowrap;">Ver cases</a>
         <a href="sobre.html" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; background:#ffffff; color:#222428; padding:0 20px; font-size:15px; font-weight:600; display:inline-flex; align-items:center; justify-content:center; line-height:1; text-decoration:none; white-space:nowrap;">Sobre mim</a>
+        <a href="https://drive.google.com/file/d/1AcSt-jYdWibsrv8BCrk3hZ93xqoiMMYv/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; background:#ffffff; color:#222428; padding:0 20px; font-size:15px; font-weight:600; display:inline-flex; align-items:center; justify-content:center; line-height:1; text-decoration:none; white-space:nowrap;">Baixar currículo ↓</a>
       </div>
       <div style="display:flex; align-items:center; gap:12px; margin-bottom:24px;">
         <span style="width:7px; height:7px; background:#2f6b82; display:block; flex-shrink:0;"></span>
@@ -505,9 +506,8 @@ class Component extends DCLogic {
       chatHasSent: !!this.state.chatSent,
       chatSent: this.state.chatSent,
       chatReplies: [
-        
-        { label: 'Conhecer minha trajetória', href: 'sobre.html', target: '_self', answer: 'Vou te contar um pouco mais de mim!' },
-        { label: 'Baixar currículo', href: 'https://drive.google.com/file/d/1AcSt-jYdWibsrv8BCrk3hZ93xqoiMMYv/view?usp=sharing', target: '_blank', external: true, answer: 'Prontinho, abrindo o PDF.' }
+        { label: 'Ver meus projetos', href: '#cases', target: '_self', answer: 'Vou te mostrar os cases!' },
+        { label: 'Conhecer minha trajetória', href: 'sobre.html', target: '_self', answer: 'Vou te contar um pouco mais de mim!' }
       ].map(r => Object.assign({}, r, { onClick: (e) => this.pickReply(e, r) })),
       toolGroups: this.toolGroups.map(g => ({ ...g, list: g.items.join(' · ') })),
       articles: this.articles,
