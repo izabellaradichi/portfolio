@@ -147,7 +147,7 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
     </div>
 
     <div class="box30" style="background:#f7f4f1; border:1px solid rgba(34,36,40,0.08); border-radius:8px; padding:24px;">
-      <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:18px;">Em 30 segundos</div>
+      <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:18px;">EM 30 SEGUNDOS</div>
       <div style="display:grid; gap:12px;">
         <sc-for list="{{ summary }}" as="s" hint-placeholder-count="3">
           <div style="display:flex; gap:12px; align-items:flex-start; font-size:1rem; line-height:1.65;">
@@ -162,7 +162,7 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
   <!-- TOC compacto (telas estreitas) -->
   <div style="position:sticky; top:84px; z-index:98; background:rgba(255,255,255,0.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); padding:14px 0 16px; margin-top:24px; display:{{ narrowToc }};">
     <div style="max-width:1040px; margin:0 auto; padding:0 24px;">
-      <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:10px;">Neste case</div>
+      <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:10px;">NESTE CASE</div>
       <div style="display:flex; gap:8px; overflow-x:auto; padding-bottom:4px; -webkit-overflow-scrolling:touch;">
         <sc-for list="{{ toc }}" as="t" hint-placeholder-count="11">
           <div style="display:flex; align-items:center; gap:8px; flex-shrink:0;">
@@ -193,7 +193,7 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
 
       <!-- TOC -->
       <aside style="position:sticky; top:110px;" data-case-toc="1">
-        <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:16px; padding-left:14px;">Neste case</div>
+        <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:16px; padding-left:14px;">NESTE CASE</div>
         <nav style="display:flex; flex-direction:column; gap:2px;">
           <sc-for list="{{ toc }}" as="t" hint-placeholder-count="11">
             <div>
@@ -353,7 +353,7 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
 
         <!-- RÓTULO DE BLOCO -->
         <div style="display:flex; align-items:center; gap:18px; margin:0 0 40px;">
-          <span style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:#5c5f66; white-space:nowrap;">O que os três tinham em comum</span>
+          <span style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; color:#5c5f66; white-space:nowrap;">O QUE OS TRÊS TINHAM EM COMUM</span>
           <span style="flex:1; height:1px; background:rgba(34,36,40,0.14);"></span>
         </div>
 
@@ -487,7 +487,7 @@ h3.ct{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !im
 
   <section style="border-top:1px solid rgba(34,36,40,0.12); margin-top:64px;">
     <div style="max-width:1040px; margin:0 auto; padding:32px 32px 40px;">
-      <span style="display:block; font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:20px;">Outros cases</span>
+      <span style="display:block; font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:20px;">OUTROS CASES</span>
       <div class="outros-grid" style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px;">
         <a href="squadtrip.html" style="display:flex; flex-direction:column; text-decoration:none; color:#222428; border:1px solid rgba(34,36,40,0.1); border-radius:8px; padding:20px; background:#ffffff;">
           <span style="font-size:12px; color:#5c5f66; line-height:1.4; margin-bottom:8px;">Produto com IA · Projeto de estudo</span>
@@ -515,7 +515,7 @@ class Component extends DCLogic {
   ids = ['contexto','canal','evoluir','criar','documentacao','conteudo','curadoria','resultado','papel','aprendizado'];
   labels = ['Contexto','Redesenhar para outro canal','Evoluir o que existia','Criar o que não existia','Como eu mostrava a conversa','O que foge do controle','Ler o que a assistente não entendeu','O antes e depois','Meu papel','O que eu faria diferente'];
   nums = { canal: '01', evoluir: '02', criar: '03' };
-  groups = { canal: 'Os três capítulos', documentacao: 'O que os três tinham em comum' };
+  groups = { canal: 'OS TRÊS CAPÍTULOS', documentacao: 'O QUE OS TRÊS TINHAM EM COMUM' };
   seps = { resultado: true };
 
   componentDidMount() {
