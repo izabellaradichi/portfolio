@@ -46,6 +46,16 @@
     a[style*="border-left:3px solid #222428"]{font-weight:600 !important; color:#222428 !important; border-left-color:#a8523a !important;}
     span[style*="min-width:22px"]{width:22px !important; height:22px !important; min-width:22px !important; border-radius:50% !important; background:#f7f4f1 !important; color:#222428 !important; font-size:12px !important; font-weight:600 !important;}
   </style>
+<style id="brief-final">
+h1,h2,h3,h1 *,h2 *,h3 *{font-style:normal !important;}
+h1{font-family:'Bricolage Grotesque',system-ui,sans-serif !important;font-weight:700 !important;font-size:32px !important;line-height:1.1 !important;}
+h2{font-family:'Bricolage Grotesque',system-ui,sans-serif !important;font-weight:700 !important;font-size:26px !important;line-height:1.15 !important;}
+h3{font-family:'Bricolage Grotesque',system-ui,sans-serif !important;font-weight:600 !important;font-size:17px !important;line-height:1.25 !important;}
+@media (max-width:640px){h1{font-size:28px !important;}h2{font-size:22px !important;}}
+a[style*="height:44px"]{font-family:'Work Sans',system-ui,sans-serif !important;font-size:15px !important;font-weight:600 !important;line-height:1 !important;border-radius:6px !important;border:1px solid #222428 !important;background:#ffffff !important;color:#222428 !important;display:inline-flex !important;align-items:center !important;justify-content:center !important;text-align:center !important;padding-left:20px !important;padding-right:20px !important;}
+a[style*="height:44px"][style*="background:#a8523a"]{background:#a8523a !important;color:#ffffff !important;border-color:#a8523a !important;}
+[style*="height:34px"]{font-size:14px !important;font-weight:600 !important;border-radius:6px !important;}
+</style>
 </head>
 <body>
 <x-dc>
@@ -115,35 +125,35 @@
     <div style="grid-column:span 8; min-width:300px;">
       <div style="display:flex; align-items:center; gap:14px; margin-bottom:18px;">
         <span style="width:46px; height:2px; background:#2f6b82; display:block;"></span>
-        <span style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428;">Sobre</span>
+        <span style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66;">Sobre</span>
       </div>
       <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(2.4rem,4.6vw,4rem); line-height:1.02; margin:0 0 18px; color:#222428;">Prazer, <em style="font-style:normal; color:#222428;">Izabella.</em></h1>
       <p style="font-size:1.1rem; line-height:1.65; color:#222428; margin:0; max-width:680px; text-wrap:pretty;">Trabalho com tecnologia desde 2020. Antes disso, passei por call center, educação ambiental em parques, loja, turismo e emissão de passagens aéreas. Aqui estão as etapas desse caminho, as ferramentas que uso e o que já escrevi.</p>
       <a href="https://drive.google.com/file/d/1AcSt-jYdWibsrv8BCrk3hZ93xqoiMMYv/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; justify-content:center; line-height:1; box-sizing:border-box; height:44px; margin:32px 0 0 0; padding:0 20px; background:#ffffff; color:#222428; border:1px solid #222428; border-radius:6px; font-size:15px; font-weight:600; white-space:nowrap; text-decoration:none;" style-hover="background:#ffffff; color:#222428;">Baixar currículo em PDF ↓</a>
       <div style="display:flex; flex-wrap:wrap; gap:0 28px; margin-top:28px;">
-        <div style="flex:1 1 240px; min-width:0; padding:16px 0; border-top:1px solid rgba(34,36,40,0.18); border-bottom:1px solid rgba(34,36,40,0.18);">
-          <div style="font-size:0.78rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#5c5f66; margin-bottom:6px;">Trajetória</div>
+        <div style="flex:1 1 240px; min-width:0; padding:16px 0; border-top:1px solid rgba(34,36,40,0.12); border-bottom:1px solid rgba(34,36,40,0.12);">
+          <div style="font-size:12px; font-weight:500; letter-spacing:normal; text-transform:none; color:#5c5f66; margin-bottom:6px;">Trajetória</div>
           <div style="font-size:1rem; font-weight:600; color:#222428;">Mais de 15 anos entre atendimento, turismo e tecnologia</div>
         </div>
-        <div style="flex:1 0 auto; min-width:0; padding:16px 0; border-top:1px solid rgba(34,36,40,0.18); border-bottom:1px solid rgba(34,36,40,0.18);">
-          <div style="font-size:0.78rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#5c5f66; margin-bottom:6px;">Disponibilidade</div>
+        <div style="flex:1 0 auto; min-width:0; padding:16px 0; border-top:1px solid rgba(34,36,40,0.12); border-bottom:1px solid rgba(34,36,40,0.12);">
+          <div style="font-size:12px; font-weight:500; letter-spacing:normal; text-transform:none; color:#5c5f66; margin-bottom:6px;">Disponibilidade</div>
           <div style="font-size:1rem; font-weight:600; color:#222428; white-space:nowrap;">Remoto, híbrido ou presencial em BH</div>
         </div>
       </div>
     </div>
     <div data-photo="1" style="grid-column:span 4; min-width:0; display:flex; justify-content:flex-end; align-self:center;">
-      <img data-reveal="fade" data-parallax="1" src="assets/izabella.jpg" alt="Foto de Izabella Radichi" style="display:block; width:100%; max-width:300px; aspect-ratio:1/1; border-radius:8px; object-fit:cover; object-position:center 12%; border:1px solid rgba(34,36,40,0.18); filter:grayscale(0.25) contrast(1.05);">
+      <img data-reveal="fade" data-parallax="1" src="assets/izabella.jpg" alt="Foto de Izabella Radichi" style="display:block; width:100%; max-width:300px; aspect-ratio:1/1; border-radius:8px; object-fit:cover; object-position:center 12%; border:1px solid rgba(34,36,40,0.12); filter:grayscale(0.25) contrast(1.05);">
     </div>
   </section>
 
-  <section style="border-top:1px solid rgba(34,36,40,0.18); background:#f7f4f1;">
+  <section style="border-top:1px solid rgba(34,36,40,0.12); background:#f7f4f1;">
     <div data-grid="1" style="max-width:1040px; margin:0 auto; padding:32px 32px; display:grid; grid-template-columns:repeat(12,1fr); gap:14px 28px;">
       <div style="grid-column:1 / -1; min-width:0;">
-        <div style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428;">Experiência</div>
+        <div style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66;">Experiência</div>
       </div>
       <div style="grid-column:1 / -1; min-width:0;">
         <sc-for list="{{ cvJobs }}" as="j" hint-placeholder-count="7">
-          <div style="padding:0 0 24px; margin-bottom:24px; border-bottom:1px solid rgba(34,36,40,0.18);">
+          <div style="padding:0 0 24px; margin-bottom:24px; border-bottom:1px solid rgba(34,36,40,0.12);">
             <div style="display:flex; justify-content:space-between; align-items:baseline; gap:20px; flex-wrap:wrap; margin-bottom:6px;">
               <h3 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.5rem; line-height:1.2; margin:0; color:#222428;">{{ j.role }}</h3>
               <span style="font-size:0.9rem; color:#5c5f66; letter-spacing:0.03em;">{{ j.period }}</span>
@@ -177,7 +187,7 @@
     </div>
   </section>
 
-  <section style="border-top:1px solid rgba(34,36,40,0.18); background:#f7f4f1;">
+  <section style="border-top:1px solid rgba(34,36,40,0.12); background:#f7f4f1;">
     <div data-grid="1" style="max-width:1040px; margin:0 auto; padding:32px 32px; display:grid; grid-template-columns:repeat(12,1fr); gap:14px 28px;">
       <div style="grid-column:1 / -1; min-width:0;">
         <div style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428;">Formação</div>
@@ -192,7 +202,7 @@
         <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:28px 40px; margin-top:18px;">
           <sc-for list="{{ courseGroups }}" as="cg" hint-placeholder-count="2">
             <div style="min-width:0;">
-              <h3 style="font-size:13px; font-weight:600; letter-spacing:normal; text-transform:none; color:#5c5f66; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(34,36,40,0.18);">{{ cg.name }}</h3>
+              <h3 style="font-size:13px; font-weight:600; letter-spacing:normal; text-transform:none; color:#5c5f66; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(34,36,40,0.12);">{{ cg.name }}</h3>
               <sc-for list="{{ cg.items }}" as="c" hint-placeholder-count="6">
                 <div style="display:flex; justify-content:space-between; gap:20px; align-items:baseline; padding:15px 0; border-bottom:1px solid rgba(34,36,40,0.16);">
             <span style="font-size:0.95rem; line-height:1.5; color:#222428;">{{ c.name }}</span>
@@ -208,11 +218,11 @@
 
   <section id="ferramentas" style="scroll-margin-top:80px; border-top:1px solid rgba(34,36,40,0.24); background:#f7f4f1;">
     <div style="max-width:1040px; margin:0 auto; padding:32px 32px;">
-      <div data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428; margin-bottom:14px;">Ferramentas</div>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:24px 28px; border-top:1px solid rgba(34,36,40,0.18); padding-top:20px;">
+      <div data-reveal="1" style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:14px;">Ferramentas</div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:24px 28px; border-top:1px solid rgba(34,36,40,0.12); padding-top:20px;">
         <sc-for list="{{ toolGroups }}" as="g" hint-placeholder-count="4">
           <div data-reveal="1">
-            <h3 style="font-size:13px; font-weight:600; letter-spacing:normal; text-transform:none; color:#5c5f66; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(34,36,40,0.18);">{{ g.name }}</h3>
+            <h3 style="font-size:13px; font-weight:600; letter-spacing:normal; text-transform:none; color:#5c5f66; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(34,36,40,0.12);">{{ g.name }}</h3>
             <div style="display:flex; flex-wrap:wrap; gap:6px;">
               <sc-for list="{{ g.items }}" as="t" hint-placeholder-count="3">
                 <span style="display:inline-flex; align-items:center; box-sizing:border-box; height:28px; background:#ffffff; border:1px solid rgba(34,36,40,0.14); color:#3b3e44; padding:0 10px; border-radius:6px; font-size:13px; font-weight:500; white-space:nowrap;">{{ t }}</span>
@@ -226,7 +236,7 @@
 
   <section id="artigos" style="scroll-margin-top:80px; border-top:1px solid rgba(34,36,40,0.24);">
     <div style="max-width:1040px; margin:0 auto; padding:32px 32px;">
-        <div data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428; margin-bottom:14px;">Artigos</div>
+        <div data-reveal="1" style="font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:#5c5f66; margin-bottom:14px;">Artigos</div>
         <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:12px;">
           <sc-for list="{{ articles }}" as="a" hint-placeholder-count="4">
             <a data-article="1" href="{{ a.url }}" target="_blank" rel="noopener noreferrer" style="display:block; box-sizing:border-box; border:1px solid rgba(34,36,40,0.12); border-radius:6px; background:#ffffff; color:#222428; padding:14px 16px; text-decoration:none; transition:box-shadow .25s;" style-hover="color:#222428; transform:translateY(-3px); box-shadow:0 8px 22px rgba(34,36,40,0.08);">
