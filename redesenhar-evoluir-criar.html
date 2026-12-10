@@ -41,6 +41,11 @@
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ec9896d71434c99965b6f0f87b3f12c"}'></script><!-- End Cloudflare Web Analytics -->
 <!-- head:fim -->
 <script src="./support.js"></script>
+<style id="ajustes-sobre-case">
+    [data-case-toc] nav a, a[style*="border-left:3px solid"]{font-size:14px !important; font-weight:500 !important; color:#3b3e44 !important;}
+    a[style*="border-left:3px solid #222428"]{font-weight:600 !important; color:#222428 !important; border-left-color:#a8523a !important;}
+    span[style*="min-width:22px"]{width:22px !important; height:22px !important; min-width:22px !important; border-radius:50% !important; background:#f7f4f1 !important; color:#222428 !important; font-size:12px !important; font-weight:600 !important;}
+  </style>
 </head>
 <body>
 <x-dc>
@@ -103,7 +108,7 @@
           <span style="width:46px; height:2px; background:#2f6b82; display:block;"></span>
           <span style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428;">Case real · Design conversacional</span>
         </div>
-        <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(2.4rem,4.6vw,4rem); line-height:1.02; margin:0 0 18px; color:#222428; text-wrap:balance;">Redesenhar, <em style="color:#222428; font-style:italic;">evoluir,</em> criar</h1>
+        <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(2.4rem,4.6vw,4rem); line-height:1.02; margin:0 0 18px; color:#222428; text-wrap:balance;">Redesenhar, <em style="color:#222428; font-style:normal;">evoluir,</em> criar</h1>
         <p style="font-size:1.1rem; line-height:1.65; color:#222428; margin:0; max-width:680px; text-wrap:pretty;">Como foi desenhar os fluxos de uma assistente conversacional para uma rede de shopping centers, de 2021 a 2025.</p>
       </div>
       <div style="grid-column:span 4; min-width:220px; display:grid; gap:0;">
@@ -142,7 +147,7 @@
   <!-- TOC compacto (telas estreitas) -->
   <div style="position:sticky; top:84px; z-index:98; background:rgba(255,255,255,0.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); padding:14px 0 16px; margin-top:24px; display:{{ narrowToc }};">
     <div style="max-width:1040px; margin:0 auto; padding:0 24px;">
-      <div style="font-size:0.68rem; font-weight:800; text-transform:uppercase; letter-spacing:0.12em; color:#222428; margin-bottom:10px;">Neste case</div>
+      <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:10px;">Neste case</div>
       <div style="display:flex; gap:8px; overflow-x:auto; padding-bottom:4px; -webkit-overflow-scrolling:touch;">
         <sc-for list="{{ toc }}" as="t" hint-placeholder-count="11">
           <div style="display:flex; align-items:center; gap:8px; flex-shrink:0;">
@@ -173,12 +178,12 @@
 
       <!-- TOC -->
       <aside style="position:sticky; top:110px;" data-case-toc="1">
-        <div style="font-size:0.76rem; font-weight:800; text-transform:uppercase; letter-spacing:0.12em; color:#222428; margin-bottom:16px; padding-left:14px;">Neste case</div>
+        <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:16px; padding-left:14px;">Neste case</div>
         <nav style="display:flex; flex-direction:column; gap:2px;">
           <sc-for list="{{ toc }}" as="t" hint-placeholder-count="11">
             <div>
               <sc-if value="{{ t.group }}" hint-placeholder-val="{{ false }}">
-                <div style="font-size:0.65rem; font-weight:800; text-transform:uppercase; letter-spacing:0.1em; color:#5c5f66; padding:18px 14px 8px; line-height:1.4;">{{ t.group }}</div>
+                <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; padding:18px 14px 8px; line-height:1.4;">{{ t.group }}</div>
               </sc-if>
               <sc-if value="{{ t.sep }}" hint-placeholder-val="{{ false }}">
                 <div style="height:1px; background:rgba(34,36,40,0.14); margin:18px 14px 14px;"></div>
@@ -208,7 +213,7 @@
         <!-- CANAL -->
         <section id="canal" style="scroll-margin-top:110px; margin-bottom:72px;">
           <div style="display:flex; align-items:baseline; gap:18px; margin:0 0 28px;">
-            <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:3rem; line-height:1; color:#222428; flex-shrink:0;">01</span>
+            <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-size:28px; font-weight:700; line-height:1; color:#222428; flex-shrink:0;">01</span>
             <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; line-height:1.2; color:#222428; margin:0; text-wrap:pretty;">Redesenhar a estrutura para outro canal</h2>
           </div>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;">A assistente nasceu no Messenger. Logo que eu entrei, ia passar a existir também no WhatsApp e foi preciso rever todo o fluxo, porque as duas plataformas não usam os mesmos templates. Foi o primeiro <b>redesenho</b> que fiz no projeto, mas longe de ser o único: ao longo do projeto, muita coisa foi revista e readequada.</p>
@@ -264,7 +269,7 @@
         <!-- EVOLUIR -->
         <section id="evoluir" style="scroll-margin-top:110px; margin-bottom:72px;">
           <div style="display:flex; align-items:baseline; gap:18px; margin:0 0 28px;">
-            <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:3rem; line-height:1; color:#222428; flex-shrink:0;">02</span>
+            <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-size:28px; font-weight:700; line-height:1; color:#222428; flex-shrink:0;">02</span>
             <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; line-height:1.2; color:#222428; margin:0; text-wrap:pretty;">Evoluir o que já existia</h2>
           </div>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 28px;">Nenhum dos fluxos que herdei chegou a 2025 do jeito que estava. Alguns exemplos do que <b>evoluiu </b>e por quê:</p>
@@ -287,7 +292,7 @@
                         <div style="font-size:0.94rem; line-height:1.6;">{{ e.before }}</div>
                       </div>
                       <div>
-                        <div style="font-size:0.68rem; font-weight:800; text-transform:uppercase; letter-spacing:0.12em; color:#222428; margin-bottom:8px;">Depois</div>
+                        <div style="font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:#5c5f66; margin-bottom:8px;">Depois</div>
                         <div style="font-size:0.94rem; line-height:1.6;">{{ e.after }}</div>
                       </div>
                     </div>
@@ -305,7 +310,7 @@
         <!-- CRIAR -->
         <section id="criar" style="scroll-margin-top:110px; margin-bottom:72px;">
           <div style="display:flex; align-items:baseline; gap:18px; margin:0 0 28px;">
-            <span style="font-family:'Work Sans', system-ui, sans-serif; font-size:3rem; line-height:1; color:#222428; flex-shrink:0;">03</span>
+            <span style="font-family:'Bricolage Grotesque', system-ui, sans-serif; font-size:28px; font-weight:700; line-height:1; color:#222428; flex-shrink:0;">03</span>
             <h2 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.8rem; line-height:1.2; color:#222428; margin:0; text-wrap:pretty;">Criar o que não existia</h2>
           </div>
           <p style="font-size:1rem; line-height:1.8; margin:0 0 24px;"><b>Criei </b>fluxos novos ao longo de todo o projeto, dos mais diretos aos mais complexos.</p>

@@ -41,6 +41,11 @@
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ec9896d71434c99965b6f0f87b3f12c"}'></script><!-- End Cloudflare Web Analytics -->
 <!-- head:fim -->
 <script src="./support.js"></script>
+<style id="ajustes-sobre-case">
+    [data-case-toc] nav a, a[style*="border-left:3px solid"]{font-size:14px !important; font-weight:500 !important; color:#3b3e44 !important;}
+    a[style*="border-left:3px solid #222428"]{font-weight:600 !important; color:#222428 !important; border-left-color:#a8523a !important;}
+    span[style*="min-width:22px"]{width:22px !important; height:22px !important; min-width:22px !important; border-radius:50% !important; background:#f7f4f1 !important; color:#222428 !important; font-size:12px !important; font-weight:600 !important;}
+  </style>
 </head>
 <body>
 <x-dc>
@@ -114,7 +119,7 @@
       </div>
       <h1 style="font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:clamp(2.4rem,4.6vw,4rem); line-height:1.02; margin:0 0 18px; color:#222428;">Prazer, <em style="font-style:normal; color:#222428;">Izabella.</em></h1>
       <p style="font-size:1.1rem; line-height:1.65; color:#222428; margin:0; max-width:680px; text-wrap:pretty;">Trabalho com tecnologia desde 2020. Antes disso, passei por call center, educação ambiental em parques, loja, turismo e emissão de passagens aéreas. Aqui estão as etapas desse caminho, as ferramentas que uso e o que já escrevi.</p>
-      <a href="https://drive.google.com/file/d/1AcSt-jYdWibsrv8BCrk3hZ93xqoiMMYv/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display:inline-block; white-space:nowrap; flex-shrink:0; margin-top:32px; background:#ffffff; color:#222428; padding:15px 30px; font-size:0.88rem; font-weight:700;" style-hover="background:#ffffff; color:#222428;">Baixar currículo em PDF ↓</a>
+      <a href="https://drive.google.com/file/d/1AcSt-jYdWibsrv8BCrk3hZ93xqoiMMYv/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; justify-content:center; line-height:1; box-sizing:border-box; height:44px; margin:32px 0 0 0; padding:0 20px; background:#ffffff; color:#222428; border:1px solid #222428; border-radius:6px; font-size:15px; font-weight:600; white-space:nowrap; text-decoration:none;" style-hover="background:#ffffff; color:#222428;">Baixar currículo em PDF ↓</a>
       <div style="display:flex; flex-wrap:wrap; gap:0 28px; margin-top:28px;">
         <div style="flex:1 1 240px; min-width:0; padding:16px 0; border-top:1px solid rgba(34,36,40,0.18); border-bottom:1px solid rgba(34,36,40,0.18);">
           <div style="font-size:0.78rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#5c5f66; margin-bottom:6px;">Trajetória</div>
@@ -148,7 +153,7 @@
             <sc-if value="{{ j.subs }}" hint-placeholder-val="{{ false }}"><div style="display:grid; gap:26px; margin:0 0 22px;">
               <sc-for list="{{ j.subs }}" as="s" hint-placeholder-count="2">
                 <div style="padding-top:20px; border-top:1px solid rgba(34,36,40,0.14);">
-                  <div style="font-size:0.78rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#5c5f66; margin-bottom:12px;">{{ s.role }} · {{ s.period }}</div>
+                  <div style="font-size:13px; font-weight:600; letter-spacing:normal; text-transform:none; color:#5c5f66; margin-bottom:16px;">{{ s.role }} · {{ s.period }}</div>
                   <sc-if value="{{ s.intro }}" hint-placeholder-val="{{ false }}"><p style="font-size:0.95rem; line-height:1.65; color:#222428; margin:-4px 0 14px; max-width:680px; text-wrap:pretty;">{{ s.intro }}</p></sc-if>
                   <ul style="list-style:none; margin:0; padding:0; display:grid; gap:10px;">
                     <sc-for list="{{ s.bullets }}" as="sb" hint-placeholder-count="4">
@@ -187,7 +192,7 @@
         <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:28px 40px; margin-top:18px;">
           <sc-for list="{{ courseGroups }}" as="cg" hint-placeholder-count="2">
             <div style="min-width:0;">
-              <h3 style="font-size:0.8rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#5c5f66; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(34,36,40,0.18);">{{ cg.name }}</h3>
+              <h3 style="font-size:13px; font-weight:600; letter-spacing:normal; text-transform:none; color:#5c5f66; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(34,36,40,0.18);">{{ cg.name }}</h3>
               <sc-for list="{{ cg.items }}" as="c" hint-placeholder-count="6">
                 <div style="display:flex; justify-content:space-between; gap:20px; align-items:baseline; padding:15px 0; border-bottom:1px solid rgba(34,36,40,0.16);">
             <span style="font-size:0.95rem; line-height:1.5; color:#222428;">{{ c.name }}</span>
@@ -207,10 +212,10 @@
       <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:24px 28px; border-top:1px solid rgba(34,36,40,0.18); padding-top:20px;">
         <sc-for list="{{ toolGroups }}" as="g" hint-placeholder-count="4">
           <div data-reveal="1">
-            <h3 style="font-size:0.8rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#5c5f66; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(34,36,40,0.18);">{{ g.name }}</h3>
+            <h3 style="font-size:13px; font-weight:600; letter-spacing:normal; text-transform:none; color:#5c5f66; margin:0 0 12px; padding-bottom:10px; border-bottom:1px solid rgba(34,36,40,0.18);">{{ g.name }}</h3>
             <div style="display:flex; flex-wrap:wrap; gap:6px;">
               <sc-for list="{{ g.items }}" as="t" hint-placeholder-count="3">
-                <span style="background:rgba(34,36,40,0.14); color:#222428; padding:4px 10px; border-radius:3px; font-size:0.88rem; font-weight:500; white-space:nowrap;">{{ t }}</span>
+                <span style="display:inline-flex; align-items:center; box-sizing:border-box; height:28px; background:#ffffff; border:1px solid rgba(34,36,40,0.14); color:#3b3e44; padding:0 10px; border-radius:6px; font-size:13px; font-weight:500; white-space:nowrap;">{{ t }}</span>
               </sc-for>
             </div>
           </div>
@@ -224,10 +229,10 @@
         <div data-reveal="1" style="font-size:0.8rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#222428; margin-bottom:14px;">Artigos</div>
         <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:12px;">
           <sc-for list="{{ articles }}" as="a" hint-placeholder-count="4">
-            <a data-article="1" href="{{ a.url }}" target="_blank" rel="noopener noreferrer" style="height:44px; box-sizing:border-box; border:1px solid #222428; border-radius:6px; display:flex; align-items:center; gap:20px; padding:18px 20px; background:#ffffff; color:#222428; transition:transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s; display:inline-flex; align-items:center; justify-content:center; line-height:1; box-sizing:border-box; padding-top:0; padding-bottom:0; font-size:15px; font-weight:600; line-height:1; padding-left:20px; padding-right:20px;" style-hover="color:#222428; transform:translateY(-3px); box-shadow:0 8px 22px rgba(34,36,40,0.08);">
+            <a data-article="1" href="{{ a.url }}" target="_blank" rel="noopener noreferrer" style="display:block; box-sizing:border-box; border:1px solid rgba(34,36,40,0.12); border-radius:6px; background:#ffffff; color:#222428; padding:14px 16px; text-decoration:none; transition:box-shadow .25s;" style-hover="color:#222428; transform:translateY(-3px); box-shadow:0 8px 22px rgba(34,36,40,0.08);">
               <span style="flex:1 1 auto; min-width:0; display:block;">
-                <span style="display:block; font-family:'Work Sans', system-ui, sans-serif; font-weight:400; font-size:1.1rem; line-height:1.3;">{{ a.title }}<span data-arrow="1" style="font-family:'Work Sans', system-ui, sans-serif; font-size:1rem; color:#222428; margin-left:8px;">↗</span></span>
-                <span style="display:inline-block; font-size:0.8rem; font-weight:600; line-height:1.4; color:#3b3e44; background:#f7f4f1; padding:3px 10px; border-radius:999px; margin-top:8px;">{{ a.tag }}</span>
+                <span style="display:block; font-family:'Work Sans', system-ui, sans-serif; font-weight:500; font-size:15px; line-height:1.3; color:#222428;">{{ a.title }}<span data-arrow="1" style="font-family:'Work Sans', system-ui, sans-serif; font-size:1rem; color:#222428; margin-left:8px;">↗</span></span>
+                <span style="display:inline-block; font-size:12px; font-weight:500; line-height:1.4; color:#5c5f66; background:#f7f4f1; padding:2px 8px; border-radius:4px; margin-top:8px;">{{ a.tag }}</span>
               </span>
             </a>
           </sc-for>
